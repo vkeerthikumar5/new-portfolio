@@ -1,0 +1,60 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: start;
+}
+
+.input-group {
+  margin-bottom: 2rem;
+}
+
+.minimal-input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 1.2rem;
+  padding: 1rem 0;
+  outline: none;
+  transition: border-color 0.3s ease, padding-left 0.3s ease;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.minimal-input::placeholder {
+  color: #52525b; /* zinc-600 */
+}
+
+.minimal-input:focus {
+  border-color: #ffffff;
+  padding-left: 0.5rem;
+}
+
+.submit-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #ffffff;
+  color: #000410;
+  border: none;
+  padding: 1.2rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #e2e8f0;
+  transform: translateX(5px);
+}
+
+@media (max-width: 968px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}
