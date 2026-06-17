@@ -11,7 +11,7 @@ import BackgroundCanvas from './components/canvas/BackgroundCanvas';
 
 const App = () => {
   return (
-    <ReactLenis root options={{ lerp: 0.05, duration: 1.5, smoothTouch: false }}>
+    <ReactLenis root options={{ lerp: 0.05, smoothTouch: false }}>
       <div style={{ position: 'relative', zIndex: 0 }}>
         {/* Dynamic 3D canvas spanning entire app */}
         <BackgroundCanvas />

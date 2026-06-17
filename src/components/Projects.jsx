@@ -71,7 +71,7 @@ const Projects = () => {
             style={{ display: 'flex', flexDirection: 'column', height: '100%' }}
           >
             <h3 style={{ fontSize: '1.6rem', fontWeight: 700, marginBottom: '1rem', color: '#fff' }}>{project.name}</h3>
-            <p style={{ color: 'var(--text-dim)', flexGrow: 1, marginBottom: '1.5rem', lineHeight: 1.6 }}>{project.description}</p>
+            <p style={{ color: 'var(--text-dim)', flexGrow: 1, marginBottom: '1.5rem', lineHeight: 1.6, textAlign: 'justify' }}>{project.description}</p>
             
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginTop: 'auto' }}>
               <p style={{ color: 'var(--accent)', fontWeight: 600, marginBottom: '0' }}>{project.tech}</p>

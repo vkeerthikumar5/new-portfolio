@@ -19,7 +19,7 @@ const About = () => {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 1, delay: 0.2 }}
         viewport={{ once: true }}
-        style={{ color: '#aaa6c3', fontSize: '1.2rem', lineHeight: '2rem', maxWidth: '800px' }}
+        style={{ color: '#aaa6c3', fontSize: '1.2rem', lineHeight: '2rem', maxWidth: '800px', textAlign: 'justify' }}
       >
         I’m Keerthi Kumar, an aspiring IT professional and Full Stack Developer with a strong foundation in the MERN stack, Laravel, and React. 
         I’m passionate about creating secure, scalable, and user-centric web applications. With hands-on experience in both frontend and backend development, 

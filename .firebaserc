@@ -1,0 +1,16 @@
+{
+  "projects": {
+    "default": "portfolio-3b6b4"
+  },
+  "targets": {
+    "porfolio-3b6b4": {
+      "hosting": {
+        "prod": [
+          "vkeerthikumar"
+        ]
+      }
+    }
+  },
+  "etags": {},
+  "dataconnectEmulatorConfig": {}
+}

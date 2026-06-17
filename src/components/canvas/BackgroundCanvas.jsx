@@ -19,9 +19,9 @@ const LiquidChromeShape = () => {
     let targetSpeed = 2;
 
     if (progress < 0.5) {
-        // Hero
+        // Hero - hidden so it starts at about
         targetPos.set(isMobile ? 0 : 2.5, isMobile ? -1 : 0, 0);
-        targetScale = 1.2;
+        targetScale = 0;
         targetDistort = 0.4;
         targetSpeed = 2;
     } else if (progress >= 0.5 && progress < 1.5) {
@@ -69,6 +69,8 @@ const LiquidChromeShape = () => {
           envMapIntensity={3.5}
           clearcoat={1.0}
           clearcoatRoughness={0.1}
+          transparent
+          opacity={0.3}
         />
       </mesh>
     </Float>
@@ -77,7 +79,7 @@ const LiquidChromeShape = () => {
 
 const BackgroundCanvas = () => {
   return (
-    <div style={{ position: 'fixed', top: 0, left: 0, width: '100vw', height: '100vh', zIndex: 0, pointerEvents: 'none' }}>
+    <div style={{ position: 'fixed', top: 0, left: 0, width: '100%', height: '100%', zIndex: 0, pointerEvents: 'none' }}>
       <Canvas camera={{ position: [0, 0, 5], fov: 45 }}>
         <ambientLight intensity={0.5} />
         <directionalLight position={[10, 10, 10]} intensity={1} />
